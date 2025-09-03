@@ -1,3 +1,5 @@
 my To-Do List
 1. learn git basics
 1. Learn Git Basics
+2. Practice git command
+3. Learn branching
