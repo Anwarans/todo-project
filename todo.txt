@@ -1,1 +1,3 @@
 my To-Do List
+1. learn git basics
+1. Learn Git Basics
